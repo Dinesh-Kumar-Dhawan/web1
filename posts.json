@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "The Magic of Oil Painting",
+    "desc": "Why oil painting is timeless",
+    "image": "https://source.unsplash.com/800x600/?painting",
+    "content": "Oil painting has been used for centuries..."
+  },
+  {
+    "id": 2,
+    "title": "Brush Techniques",
+    "desc": "Learn different brush strokes",
+    "image": "https://source.unsplash.com/800x600/?art",
+    "content": "Different brushes create different textures..."
+  }
+]

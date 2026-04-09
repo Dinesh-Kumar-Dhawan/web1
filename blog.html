@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="index.html">← Back</a>
+
+<div id="blog-container"></div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const id = params.get("id");
+
+fetch("posts.json")
+  .then(res => res.json())
+  .then(data => {
+    const post = data.find(p => p.id == id);
+    document.getElementById("blog-container").innerHTML = `
+      <h1>${post.title}</h1>
+      <img src="${post.image}" />
+      <p>${post.content}</p>
+    `;
+  });
+</script>
+
+</body>
+</html>
